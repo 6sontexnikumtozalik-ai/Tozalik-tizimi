@@ -558,6 +558,18 @@ async function removeImage(id) {
 document.getElementById('password-input').addEventListener('keydown', function (e) { if (e.key === 'Enter') login(); });
 if (state.token) enterApp();
 </script>
+<style>
+body{background:#e8f9ee!important;color:#14532d!important;font-family:sans-serif!important;}
+h1,h2,h3{color:#15803d!important;}
+button,.btn,input[type="submit"]{background:#16a34a!important;color:#fff!important;border:none!important;border-radius:10px!important;padding:12px 20px!important;font-weight:bold!important;cursor:pointer!important;box-shadow:0 3px 10px rgba(22,163,74,.3)!important;}
+button:hover,.btn:hover{background:#15803d!important;}
+input,select,textarea{border:2px solid #86efac!important;border-radius:10px!important;padding:10px!important;}
+input:focus,select:focus{border-color:#16a34a!important;outline:none!important;}
+table{border-collapse:collapse;width:100%!important;}
+th{background:#16a34a!important;color:#fff!important;padding:10px!important;}
+td{border:1px solid #bbf7d0!important;padding:8px!important;}
+.card,.login-box,.container,form{background:#fff!important;border:1px solid #86efac!important;border-radius:14px!important;padding:15px!important;}
+</style>
 </body>
 </html>
 `;
