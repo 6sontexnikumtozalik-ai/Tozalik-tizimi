@@ -229,7 +229,7 @@ async function scoreReport(request, env, session, reportId) {
   const body = await request.json().catch(() => null);
   const score = Number(body?.score);
 
-  if (!Number.isInteger(score)  score < 1  score > 10) {
+  if (!Number.isInteger(score) || score < 1 || score > 10) {
     return json({ error: 'Ball 1 dan 10 gacha bo‘lishi kerak.' }, 400);
   }
 
