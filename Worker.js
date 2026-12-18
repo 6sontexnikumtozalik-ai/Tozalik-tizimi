@@ -557,6 +557,6 @@ async function removeImage(id) {
 }
 document.getElementById('password-input').addEventListener('keydown', function (e) { if (e.key === 'Enter') login(); });
 if (state.token) enterApp();
+document.head.insertAdjacentHTML('beforeend','<style>body{background:#e8f9ee!important;color:#14532d!important}h1,h2,h3{color:#15803d!important}button,.btn,input[type="submit"]{background:#16a34a!important;color:#fff!important;border:none!important;border-radius:10px!important;padding:12px 20px!important;font-weight:bold!important;cursor:pointer!important}button:hover,.btn:hover{background:#15803d!important}input,select,textarea{border:2px solid #86efac!important;border-radius:10px!important;padding:10px!important}input:focus,select:focus{border-color:#16a34a!important;outline:none!important}table{border-collapse:collapse;width:100%!important}th{background:#16a34a!important;color:#fff!important;padding:10px!important}td{border:1px solid #bbf7d0!important;padding:8px!important}</style>');
 </script>
-<style>
-<style>body{background:#e8f9ee!important}button,.btn,input[type="submit"]{background:#16a34a!important;color:#fff!important;border:none!important;border-radius:8px!important;padding:10px 16px!important;font-weight:bold!important}input,select,textarea{border:2px solid #86efac!important;border-radius:8px!important;padding:8px!important}th{background:#16a34a!important;color:#fff!important}</style>
+</body>
