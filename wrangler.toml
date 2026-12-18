@@ -1,3 +1,6 @@
 name = "tozalik-tizimi"
 main = "Worker.js"
 compatibility_date = "2026-12-18"
+[[kv_namespaces]]
+binding = "DATA_KV"
+id = "7089a8614d02457b9dd9835501f355b9"
