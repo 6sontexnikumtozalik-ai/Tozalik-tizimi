@@ -300,6 +300,9 @@ function json(data, status = 200) {
 const APP_HTML = String.raw`<!doctype html>
 <html lang="uz">
 const APP_HTML = `<!doctype html>
+<html lang="uz">
+... (butun HTML kodingiz) ...
+</html>`;
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#1E3A8A">
