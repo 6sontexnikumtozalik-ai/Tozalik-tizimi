@@ -557,7 +557,7 @@ async function removeImage(id) {
 }
 document.getElementById('password-input').addEventListener('keydown', function (e) { if (e.key === 'Enter') login(); });
 if (state.token) enterApp();
-document.head.insertAdjacentHTML('beforeend','<style>body{background:#e8f9ee!important}button,.btn,input[type="submit"]{background:#16a34a!important;color:#fff!important;border:none!important;border-radius:10px!important;padding:10px 18px!important;font-weight:bold!important}input,select,textarea{border:2px solid #86efac!important;border-radius:10px!important;padding:8px!important}th{background:#16a34a!important;color:#fff!important}</style>');
+
 
 </script>
 </body>
