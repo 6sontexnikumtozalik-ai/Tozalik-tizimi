@@ -1,5 +1,3 @@
-`
-javascript
 const GROUP_PASSWORDS = {
   '1': 'a7K9m2', '2': 'x3P8q5', '3': 'b9R2v7', '4': 'c5T6n8',
   '5': 'd2W4h9', '6': 'e8Y3f1', '7': 'g6U5d2', '8': 'h4J9c3',
@@ -301,7 +299,7 @@ function json(data, status = 200) {
 
 const APP_HTML = String.raw`<!doctype html>
 <html lang="uz">
-<head>
+const APP_HTML = `<!doctype html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#1E3A8A">
